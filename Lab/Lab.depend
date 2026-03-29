@@ -1,0 +1,34 @@
+# depslib dependency file v1.0
+1773916343 source:d:\lab2\lab\main.cpp
+	<iostream>
+	<cstdio>
+	<cstdlib>
+	<ctime>
+	<cstring>
+	<conio.h>
+	<windows.h>
+	<termios.h>
+	<unistd.h>
+	"log.h"
+	"save.h"
+
+1773916343 d:\lab2\lab\log.h
+
+1773914430 d:\lab2\lab\gen.h
+	"log.h"
+
+1773916343 d:\lab2\lab\save.h
+	"log.h"
+
+1773916417 source:d:\lab2\lab\gen.cpp
+	<cstdlib>
+	"log.h"
+
+1773916343 source:d:\lab2\lab\log.cpp
+	"log.h"
+
+1773916343 source:d:\lab2\lab\save.cpp
+	<cstdio>
+	<cstring>
+	"save.h"
+
